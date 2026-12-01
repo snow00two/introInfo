@@ -2,7 +2,7 @@
 %%BoundingBox: 0 0 139 98 
 %%HiResBoundingBox: 0 0 138.78258 97.01454 
 %%Creator: MetaPost 2.11
-%%CreationDate: 2026.11.05:1633
+%%CreationDate: 2026.12.01:1604
 %%Pages: 1
 %%BeginProlog
 %%EndProlog

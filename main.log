@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.5.23)  5 NOV 2026 16:33
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.5.23)  1 DEC 2026 16:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1470,9 +1470,9 @@ File: ~/Documents/GitHub/introInfo/ch1/images/column.pdf Graphic file (type pdf
 )
 <~/Documents/GitHub/introInfo/ch1/images/column.pdf>
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.0pt on input line 285.
+(Font)              scaled to size 11.0pt on input line 286.
 LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 
-285.
+286.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmtt.fd
 File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1486,7 +1486,7 @@ ter_museum_cropped.png Graphic file (type bmp)
 <~/Documents/GitHub/introInfo/ch1/images/Macintosh,_Google_NY_office_computer_m
 useum_cropped.png>
 LaTeX Font Info:    Font shape `U/ccicons/m/n' will be
-(Font)              scaled to size 9.89993pt on input line 326.
+(Font)              scaled to size 9.89993pt on input line 327.
 
 
 [5]
@@ -1494,21 +1494,21 @@ File: ~/Documents/GitHub/introInfo/ch1/images/vscode.pdf Graphic file (type pdf
 )
 <~/Documents/GitHub/introInfo/ch1/images/vscode.pdf>
 LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <11> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 399.
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 400.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.0pt on input line 399.
+(Font)              scaled to size 11.0pt on input line 400.
 LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <11> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 399.
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 400.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.0pt on input line 399.
+(Font)              scaled to size 11.0pt on input line 400.
 LaTeX Font Info:    Font shape `JT1/gt/bx/n' in size <11> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 399.
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 400.
 LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
-(Font)              scaled to size 11.0pt on input line 399.
+(Font)              scaled to size 11.0pt on input line 400.
 LaTeX Font Info:    Font shape `JY1/gt/bx/n' in size <11> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 399.
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 400.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 11.0pt on input line 399.
+(Font)              scaled to size 11.0pt on input line 400.
 
 
 [6]
@@ -1530,14 +1530,14 @@ df)
 
 [9]
 LaTeX Font Info:    Trying to load font information for OML+lmr on input line 6
-13.
+14.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omllmr.fd
 File: omllmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `OML/lmr/m/n' in size <11> not available
-(Font)              Font shape `OML/lmm/m/it' tried instead on input line 613.
+(Font)              Font shape `OML/lmm/m/it' tried instead on input line 614.
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
-nput line 627.
+nput line 628.
 )
 
 [10]
@@ -1703,6 +1703,19 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 \openout2 = `ch3/ch3.aux'.
 
  (./ch3/ch3.tex
+LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <8.80003> not available
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 77.
+LaTeX Font Info:    Font shape `JT1/gt/m/n' will be
+(Font)              scaled to size 8.80003pt on input line 77.
+LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <8.80003> not available
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 77.
+LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
+(Font)              scaled to size 8.80003pt on input line 77.
+
+
+LaTeX Warning: Citation `T' on page 29 undefined on input line 77.
+
+
 
 [29
 
@@ -1722,33 +1735,33 @@ File: ~/Documents/GitHub/introInfo/ch3/images/figure4.3 Graphic file (type eps)
 
 
 [30]
-Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 274.
+Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 275.
  (I search kanjifont definition file: . . )
 LaTeX Font Info:    Font shape `JT1/mc/m/n' will be
-(Font)              scaled to size 10.0pt on input line 274.
+(Font)              scaled to size 10.0pt on input line 275.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 10.0pt on input line 274.
+(Font)              scaled to size 10.0pt on input line 275.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 285.
+(Font)              <10> on input line 286.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 285.
+(Font)              <7> on input line 286.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 285.
+(Font)              <5> on input line 286.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 7.0pt on input line 285.
+(Font)              scaled to size 7.0pt on input line 286.
 LaTeX Font Info:    Font shape `JY1/mc/m/n' will be
-(Font)              scaled to size 5.0pt on input line 285.
+(Font)              scaled to size 5.0pt on input line 286.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 10.0pt on input line 285.
+(Font)              scaled to size 10.0pt on input line 286.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 7.0pt on input line 285.
+(Font)              scaled to size 7.0pt on input line 286.
 LaTeX Font Info:    Font shape `JY1/gt/m/n' will be
-(Font)              scaled to size 5.0pt on input line 285.
-Package CIRC Info: `\put \P \_ \L \S ' restored on input line 294.
-Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 299.
-Package CIRC Info: `\put \P \_ \L \S ' restored on input line 325.
-Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 329.
-Package CIRC Info: `\put \P \_ \L \S ' restored on input line 363.
+(Font)              scaled to size 5.0pt on input line 286.
+Package CIRC Info: `\put \P \_ \L \S ' restored on input line 295.
+Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 300.
+Package CIRC Info: `\put \P \_ \L \S ' restored on input line 326.
+Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 330.
+Package CIRC Info: `\put \P \_ \L \S ' restored on input line 364.
 File: ~/Documents/GitHub/introInfo/ch3/images/figure4.4 Graphic file (type eps)
 
 <~/Documents/GitHub/introInfo/ch3/images/figure4.4>
@@ -1782,8 +1795,8 @@ File: ~/Documents/GitHub/introInfo/ch3/images/figure4.10 Graphic file (type eps
 File: ~/Documents/GitHub/introInfo/ch3/images/figure4.11 Graphic file (type eps
 )
 <~/Documents/GitHub/introInfo/ch3/images/figure4.11>
-Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 498.
-Package CIRC Info: `\put \P \_ \L \S ' restored on input line 561.
+Package CIRC Info: `\put \P \_ \L \S ' redefined on input line 499.
+Package CIRC Info: `\put \P \_ \L \S ' restored on input line 562.
 File: ~/Documents/GitHub/introInfo/ch3/images/figure4.12 Graphic file (type eps
 )
 <~/Documents/GitHub/introInfo/ch3/images/figure4.12>
@@ -1910,6 +1923,9 @@ File: ~/Documents/GitHub/introInfo/ch4/images/macaddress.pdf Graphic file (type
 <~/Documents/GitHub/introInfo/ch4/images/macaddress.pdf>
 File: ~/Documents/GitHub/introInfo/ch4/images/hub.pdf Graphic file (type pdf)
 <~/Documents/GitHub/introInfo/ch4/images/hub.pdf>
+
+Overfull \vbox (2.5617pt too high) has occurred while \output is active []
+
 
 
 [49]
@@ -2217,6 +2233,10 @@ f)
 
 [100]
 
+LaTeX Warning: Citation `T' on page 101 undefined on input line 357.
+
+
+
 [101]
 
 [102])
@@ -2459,11 +2479,19 @@ File: ~/Documents/GitHub/introInfo/appe/images/pagesTest.pdf Graphic file (type
 
 [152]
 
-[153]
-No file main.ind.
+[153] (./main.ind
+
+[154]
 
 
-[154] (./main.aux (./intro/intro.aux) (./ch1/ch1.aux) (./ch2/ch2.aux)
+
+[155
+
+]
+
+
+
+[156]) (./main.aux (./intro/intro.aux) (./ch1/ch1.aux) (./ch2/ch2.aux)
 (./ch3/ch3.aux) (./ch4/ch4.aux) (./ch5/ch5.aux) (./ch6/ch6.aux)
 (./appa/appa.aux) (./appb/appb.aux) (./appc/appc.aux) (./appd/appd.aux)
 (./appe/appe.aux))
@@ -2478,18 +2506,21 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 1.2pt have occurred.
 
 
+LaTeX Warning: There were undefined references.
+
+
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 656DCD975BC3624BAA915A7F25B7F588;12566.
+(rerunfilecheck)             Checksum: 806CD1174559D7C5B32F31B178064A40;12559.
  ) 
 Here is how much of TeX's memory you used:
- 35544 strings out of 473836
- 816445 string characters out of 5731189
- 1093173 words of memory out of 5000000
- 57993 multiletter control sequences out of 15000+600000
- 742499 words of font info for 258 fonts, out of 8000000 for 9000
+ 35561 strings out of 473836
+ 816686 string characters out of 5731189
+ 1094420 words of memory out of 5000000
+ 58007 multiletter control sequences out of 15000+600000
+ 742950 words of font info for 259 fonts, out of 8000000 for 9000
  929 hyphenation exceptions out of 8191
  100i,17n,105p,906b,1257s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.dvi (162 pages, 594688 bytes).
+Output written on main.dvi (164 pages, 614652 bytes).

@@ -14,7 +14,7 @@ a = 3pt;
 b = 3pt;
 
 beginfig(1);
-   z0 = (0,a);
+   z0 = (0,3a);
    for i = 1 upto 14:
       for j = 0 upto 9:
          z[ 10i + j] = z0 + (i*a, (9-j)*b);

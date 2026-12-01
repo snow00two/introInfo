@@ -15,9 +15,9 @@ a=13pt;
 
 beginfig(1);
    for i=0 upto 9: %x-axis
-   for j=0 upto 5: %y-axis
-      z[i*10+j]=(i*a,(5-j)*a);
-   endfor;
+      for j=0 upto 5: %y-axis
+         z[i*10+j]=(i*a,(5-j)*a) + (0,a);
+      endfor;
    endfor;
    
    drawarrow z1--z81;
@@ -32,7 +32,7 @@ endfig;
 beginfig(2);
    for i=0 upto 9: %x-axis
       for j=0 upto 6: %y-axis
-         z[i*10+j]=(i*a,(5-j)*a);
+         z[i*10+j]=(i*a,(5-j)*a)+ (0,a);
       endfor;
    endfor;
    

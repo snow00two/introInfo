@@ -101,26 +101,26 @@
 %
 %
 \chapter{CLI入門}
-\section{コンピューターの歴史}
-コンピューターの歴史を簡単に振り反ってみる：
+\section{コンピュータの歴史}
+コンピュータの歴史を簡単に振り反ってみる：
 \begin{itemize}
    \item
        19世紀半ばにバベッジ(Babbage)による階差機関・解析機関の構想があった．
-       計画は現代のコンピューターに近かったが，
+       計画は現代のコンピュータに近かったが，
        開発には成功しなかった．
        \href{https://www.youtube.com/watch?v=0anIyVGeWOI}
        {近年実現された階差機関}
  
    \item
-       19世紀後半にはアナログコンピューターが登場した．
+       19世紀後半にはアナログコンピュータが登場した．
        例へば1930年頃のバネバー・ブッシュ(Vannevar Bush) の微分解析機がある．
    \item
-      19世紀末にホレリス\footnote{のちのIBM( International Business Machines )の創業者の一人}(Hollerith)
+      19世紀末にホレリス\footnote{のちのIBM( International Business Machines )の創業者の一人. }(Hollerith)
       により開発されたパンチカードを使った集計で
       合衆国の国勢調査が行われた．
    \item
       1936年チューリング(A.~Turing)がチューリングマシンの概念を発表し，
-      計算可能性について考察を行った(\cite{Turing})．
+      計算可能性について考察を行った(\cite{Turing}, 参 \S~\ref{SecTuringM}〜\S~\ref{SecUTuringM})．
 
    \item
       最初の電子計算機ENIACがモークリー(J.Mauchly)とエッカート(J.P.Eckert)により1943〜1946に開発された．
@@ -128,8 +128,8 @@
    \item
       1951年フォン・ノイマン(von Neumann)による史上初の
       ストアドプログラム(stored program)方式の
-      コンピューターEDVACが開発された．
-      現在のコンピューターは全てこのノイマン型の子孫である．
+      コンピュータEDVACが開発された\footnote{歴史的にはEDVACの設計をもとに開発されたEDSACなどの方が発表されたのは早い.}．
+      現在のコンピュータは全てこのノイマン型の子孫である．
       そのころの入力法は
       \href{https://www.youtube.com/shorts/DveA0EuI5qc}{紙テープ}や
       \href{https://www.youtube.com/watch?v=0065zKzeCWI}{パンチカード}だった．
@@ -159,7 +159,7 @@
       \href{https://www.youtube.com/watch?v=Q07PhW5sCEk&list=PLT8Ms9NT2xpb6yBvtVpBXzUoIMAhDu0G9}
       {CTSS}(Compatible Time Sharing System) が生まれ，
       テレタイプやキーボードからモニターを見ながら
-      コンピューターに命令するというインタープリターを使った
+      コンピュータに命令するというインタープリターを使った
       使用が盛んになり，そこからそのプログラムは
       OS (Operating System)と呼ばれるようになった．
       数々の商用OS(例
@@ -189,7 +189,7 @@
             1991 リーナス・トーバルズ(Linus B.~Torvalds) が Linux を公開し，
             今でも開発が続いている．
             皆さんが使っているアンドロイド携帯や
-            クラウドのコンピューターの多くはLinuxベースである\footnote{Linuxの重要な判断の最終決定はトーバルズが行っている．そのためトーバルズに何かがあったとき，コンクラーベが行われることになっている}．
+            クラウドのコンピュータの多くはLinuxベースである\footnote{Linuxの重要な判断の最終決定はトーバルズが行っている．そのためトーバルズに何かがあったとき，コンクラーベが行われることになっている.}．
             
 
       \end{itemize}
@@ -206,7 +206,7 @@
    \item 最近生成 AI の発達で, 発話やジェスチャーでスマホやパソコンを制御する NUI(Natural User Interface)が広がっている．
    
    \item
-      個人的には嫌だが，BCI(ブレイン・コンピューター・インタフェース）
+      個人的には嫌だが，BCI(ブレイン・コンピュータ・インタフェース）
       の時代が来るかも知れない．
 
 \end{itemize}
@@ -246,12 +246,13 @@
       Bill Gate の率いるMicroSoftは86-DOS を元に
       MS-DOS  = MicroSoft Disc Operating System を開発した．
       1984年のMacintosh の発売の後， 
-      1985年にMS-DOS の上にGUIとしてWindows 1.0 を開発・発売し，
+      1985年にMS-DOS の上にGUIとしてWindows 1.0 を開発・発売し(参 
+      付録~\ref{his:excel})，
       1992年に Windows 3.1, 1995年に Windows 95 が発売され，現在に繋がる．
 
    
 \end{itemize}
-コンピューターの発展の詳しい歴史については \cite{Jobs}, \cite{interface}, \cite{history}, \cite{UNIX}, \cite{Kay}, \cite{tools} などを参照してほしい．YouTube などで検索すると興味深い動画も多数見つかる．
+コンピュータの発展の詳しい歴史については \cite{Jobs}, \cite{interface}, \cite{history}, \cite{UNIX}, \cite{Kay}, \cite{tools} などを参照してほしい．YouTube などで検索すると興味深い動画も多数見つかる．
 インターネットの発達と生成AIの発達については後日解説する．
 
 \section{CLI}
@@ -269,7 +270,7 @@ Linux もUnixの親戚に当たる),
 shell の使い方については次のセクションで説明する．
 \begin{itemize}
    \item
-      ディレクトリー：% DOM
+      ディレクトリ：% DOM
       \begin{figure}[htb]
          \centering
          \includegraphics{~/Documents/GitHub/introInfo/ch1/images/figure.1}
@@ -281,9 +282,9 @@ shell の使い方については次のセクションで説明する．
          \caption{Column 表示でのツーリー構造の確認}\label{column}
       \end{figure}
             
-         ディレクトリーやファイルは図~\ref{tree}のようなツリー構造に配置されている．
+         ディレクトリやファイルは図~\ref{tree}のようなツリー構造に配置されている．
          特にパソコンのハードディスクの一番上の部分をルートといい \verb/// と表す．
-         全てのディレクトリーやファイルはルートから一意的にたどっていく
+         全てのディレクトリやファイルはルートから一意的にたどっていく
          ことが出来る．
          ファイルやディレクトリが\verb/// から見てどこにあるかを示すのを
          \term[]{絶対path}という．
@@ -328,7 +329,7 @@ shell の使い方については次のセクションで説明する．
 　\end{minipage} 
 \end{figure}
 
-      後で出てくる .. は一つ上のディレクトリーをあらわす\term[]{相対 path}の例
+      後で出てくる .. は一つ上のディレクトリをあらわす\term[]{相対 path}の例
 
       \item
       不可視ファイル：
@@ -351,13 +352,13 @@ shell の使い方については次のセクションで説明する．
          セキュリティーの観点からも表示するのが望ましい．
    
    \item        
-         関係したファイルは一つのディレクトリーに，
-         関連していないファイルは異なるディレクトリーにいれ，
-         関連のある，あるいは類似のディレクトリーは纏めて一つの大きなデレクトリー
+         関係したファイルは一つのディレクトリに，
+         関連していないファイルは異なるディレクトリにいれ，
+         関連のある，あるいは類似のディレクトリは纏めて一つの大きなデレクトリー
          に入れるなど入れ子構造にして（それがツリー構造の定義である）
          管理するのが基本である．
-         また，簡単にそのディレクトリーを説明するテキストファイル ReadMe.txt, 
-         README.mdをそのディレクトリーに置くことも良い習慣である．
+         また，簡単にそのディレクトリを説明するテキストファイル ReadMe.txt, 
+         README.mdをそのディレクトリに置くことも良い習慣である．
          
 
 %   \item
@@ -367,7 +368,7 @@ shell の使い方については次のセクションで説明する．
 %
 %root 
 %
-%ログインディレクトリー
+%ログインディレクトリ
 %作業ディレクトリ
 %
 %ファイル管理
@@ -404,7 +405,7 @@ shell の使い方については次のセクションで説明する．
             (IDE = Integrated Development Environment)Visual Studio Code
             （略称VSCode, \href{https://code.visualstudio.com}{ここからダウンロード}
             可能，図 \ref{vscodeTerm}参)．
-            様々なコンピューター言語のための（自動補完，構文解析のための）
+            様々なコンピュータ言語のための（自動補完，構文解析のための）
             インテリセンス，リンター，スニペット，ユニットテスト
             \footnote{詳しい説明はネット等で調べてください.}等の機能拡張がある．
             マイクロソフトのVisual Studio  シリーズのエディタのみをフリーで公開した
@@ -464,7 +465,7 @@ shell の使い方については次のセクションで説明する．
 %            (\cite{P5})．
 %      \end{enumerate}
    \item
-      version 管理の基本ソフト git とネットサーバー GitHub. 
+      version 管理の基本ソフト git とネットサーバー GitHub(参 付録~\ref{git}). 
       多人数で開発を行うにはこれを使いこなさないといけないが，
       個人開発でも有用．
       GitHubで VSCode の設定ファイルの同期も出来る．
@@ -641,8 +642,8 @@ shellには全てをキーインしなくても，ファイル名などをある
 %      どれでも良いのでよく使う言語の正規表現をマスターすることをお奨めする．
 %      すると少しの変更で他の言語でも使えるようになる．
 \begin{Q}
-   コマンドラインを使い，ディレクトリーを移動したり，
-   ディレクトリーやファイルの作成や削除を行って下さい．
+   コマンドラインを使い，ディレクトリを移動したり，
+   ディレクトリやファイルの作成や削除を行って下さい．
 \end{Q}
 
 %授業の中で出すレポートの幾つかを解いて
@@ -693,7 +694,7 @@ shellには全てをキーインしなくても，ファイル名などをある
 %
 %   \bibitem{K}  
 %      カーニハン, 
-%      教養としてのコンピューターサイエンス講義 第二版, 日経BP, 2020.
+%      教養としてのコンピュータサイエンス講義 第二版, 日経BP, 2020.
 %  
 %     \bibitem{UNIX}
 %      カーニハン,
