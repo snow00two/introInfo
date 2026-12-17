@@ -270,9 +270,11 @@ WAN=Wide Area Network の緩やかな塊がインターネットである．
       \term[]{プロトコル}(protocol)とは
       もともと外交における議定書のことであるが，
       コンピュータのネットワークでは全体で守る規約のことである．
-      特にインターネットではTCP/IPという規約で代表される
-      ものである．
-      これもパケット転送技術である．その構造を図で表すと図~\ref{levels}のようになる．
+      特にインターネットはTCP/IPという規約で代表されるプロトコルの
+      上に構築されている．ヴィント・カーフ(Vint Cerf), ボブ・カーン(Bob Kahn)
+      らにより開発された．
+      小包のようにデータを小さくまとめて送るパケット転送技術である．
+      その構造を図で表すと図~\ref{levels}のようになる．
 
       \begin{figure}[htb]
          \centering
@@ -321,7 +323,7 @@ WAN=Wide Area Network の緩やかな塊がインターネットである．
       \]
        のような名前でアドレスを表すことが多い．
       これを\term[]{ドメインネーム}という．各ドメイン名の最後の部分(com, jp, io)を
-      \term[]{トップドメイン}という\footnote{comは米国の商業トップドメイン，jpは日本の国別トップドメイン名, ioはBritish Indian Ocean Territory (イギリス領インド洋地域)の国別トップドメインだが，最近はIO=Input/Output に掛けて新興IT企業などが使っている．}．
+      \term[]{トップドメイン}という\footnote{comは米国の商業トップドメイン，jpは日本の国別トップドメイン名, ioはBritish Indian Ocean Territory (イギリス領インド洋地域)の国別トップドメインだが，最近はIO=Input/Output に掛けて新興IT企業などが使っている．つまり，今では国や分野に関係なく売買されている．}．
       ドメインネームをIPアドレスに変換するサービスを行うのが
       \term[]{DNS}(Domain Name System) である．
       実際に仕事を行っているサーバーをDNS Server という．
@@ -466,7 +468,7 @@ UNIXの端末にはTCP/IP用の様々なツールが用意されている：
 \subsection{Webの始まり}\label{web}
 現在インターネットで最も使われているのが
 \term[]{WWW}(World Wide Web), 略してW3 とか Web と呼ばれるプロトコルである．
-1980年にCERN (Centre Europ\' een de Recherche Nucl\' eaire)のティム・バーナーズ=リー(\cite{BL})が個人的な開発を始め， 
+1980年にCERN (Centre Europ\' een de Recherche Nucl\' eaire)のティム・バーナーズ=リー(\cite{BL}\footnote{この本にはWebがどのように生まれ・発達・変化して現代のようになったのかが詳しく述べられている．})が個人的な開発を始め， 
 1989年に「\href{https://repository.cern/records/6kxvc-v6203/preview/dd-89-001.pdf}{Information Management: A Proposa}l」という提案書をまとめた．そこに書かれているのがWWWである．
 
 WebはもともとURL・HTTP・HTMLというプロトコルの三つ組みから成っていた．

@@ -34,7 +34,7 @@
 \indexentry{インターネット|hyperpage}{49}
 \indexentry{プロトコル|hyperpage}{51}
 \indexentry{IP address|hyperpage}{52}
-\indexentry{DHCP|hyperpage}{52}
+\indexentry{DHCP|hyperpage}{53}
 \indexentry{ドメインネーム|hyperpage}{53}
 \indexentry{トップドメイン|hyperpage}{53}
 \indexentry{DNS|hyperpage}{53}
@@ -45,7 +45,7 @@
 \indexentry{アプリケーション層|hyperpage}{54}
 \indexentry{Wellknown port|hyperpage}{54}
 \indexentry{WWW|hyperpage}{55}
-\indexentry{URL|hyperpage}{55}
+\indexentry{URL|hyperpage}{56}
 \indexentry{スキーム|hyperpage}{56}
 \indexentry{HTTP|hyperpage}{56}
 \indexentry{HTML|hyperpage}{56}
@@ -59,7 +59,7 @@
 \indexentry{HTTPS|hyperpage}{59}
 \indexentry{クエリ|hyperpage}{59}
 \indexentry{パーセントエンコーディング|hyperpage}{59}
-\indexentry{クッキー|hyperpage}{59}
+\indexentry{クッキー|hyperpage}{60}
 \indexentry{群|hyperpage}{65}
 \indexentry{単位元|hyperpage}{65}
 \indexentry{逆元|hyperpage}{65}
