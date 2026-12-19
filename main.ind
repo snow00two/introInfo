@@ -15,8 +15,8 @@
   \indexspace
 
   \item HTML, \hyperpage{56}
-  \item HTTP, \hyperpage{55}
-  \item HTTPS, \hyperpage{58}
+  \item HTTP, \hyperpage{56}
+  \item HTTPS, \hyperpage{59}
 
   \indexspace
 
@@ -33,7 +33,7 @@
 
   \indexspace
 
-  \item TCP, \hyperpage{53}
+  \item TCP, \hyperpage{54}
 
   \indexspace
 
@@ -57,7 +57,7 @@
   \item オイラー関数, \hyperpage{67}
   \item オートマトン, \hyperpage{38}
   \item カラーコード, \hyperpage{18}
-  \item クエリ, \hyperpage{58}
+  \item クエリ, \hyperpage{59}
   \item クッキー, \hyperpage{59}
   \item クライアント, \hyperpage{56}
   \item サイバーキルチェーン, \hyperpage{77}
@@ -65,7 +65,7 @@
   \item サンプリング周波数, \hyperpage{20}
   \item サンプリング定理, \hyperpage{21}
   \item サーバー, \hyperpage{56}
-  \item スキーム, \hyperpage{55}
+  \item スキーム, \hyperpage{56}
   \item ゼロトラスト, \hyperpage{82}
   \item ソーシャルエンジニアリング, \hyperpage{84}
   \item タグ, \hyperpage{57}
@@ -88,7 +88,7 @@
   \item プロトコル, \hyperpage{51}
   \item ヘッド, \hyperpage{40}
   \item ホフマン法, \hyperpage{28}
-  \item ポート, \hyperpage{53}
+  \item ポート, \hyperpage{54}
   \item ユニバーサルチューリングマシン, \hyperpage{43}
   \item ランレングス法, \hyperpage{27}
   \item リスク, \hyperpage{76}

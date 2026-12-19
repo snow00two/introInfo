@@ -34,20 +34,20 @@
 \indexentry{インターネット|hyperpage}{49}
 \indexentry{プロトコル|hyperpage}{51}
 \indexentry{IP address|hyperpage}{52}
-\indexentry{DHCP|hyperpage}{52}
+\indexentry{DHCP|hyperpage}{53}
 \indexentry{ドメインネーム|hyperpage}{53}
 \indexentry{トップドメイン|hyperpage}{53}
 \indexentry{DNS|hyperpage}{53}
 \indexentry{ルーティング|hyperpage}{53}
-\indexentry{TCP|hyperpage}{53}
-\indexentry{ポート|hyperpage}{53}
+\indexentry{TCP|hyperpage}{54}
+\indexentry{ポート|hyperpage}{54}
 \indexentry{UDP|hyperpage}{54}
 \indexentry{アプリケーション層|hyperpage}{54}
 \indexentry{Wellknown port|hyperpage}{54}
 \indexentry{WWW|hyperpage}{55}
-\indexentry{URL|hyperpage}{55}
-\indexentry{スキーム|hyperpage}{55}
-\indexentry{HTTP|hyperpage}{55}
+\indexentry{URL|hyperpage}{56}
+\indexentry{スキーム|hyperpage}{56}
+\indexentry{HTTP|hyperpage}{56}
 \indexentry{HTML|hyperpage}{56}
 \indexentry{ハイパーテキスト|hyperpage}{56}
 \indexentry{サーバー|hyperpage}{56}
@@ -56,10 +56,10 @@
 \indexentry{タグ|hyperpage}{57}
 \indexentry{CSS|hyperpage}{58}
 \indexentry{JavaScript|hyperpage}{58}
-\indexentry{HTTPS|hyperpage}{58}
-\indexentry{クエリ|hyperpage}{58}
+\indexentry{HTTPS|hyperpage}{59}
+\indexentry{クエリ|hyperpage}{59}
 \indexentry{パーセントエンコーディング|hyperpage}{59}
-\indexentry{クッキー|hyperpage}{59}
+\indexentry{クッキー|hyperpage}{60}
 \indexentry{群|hyperpage}{65}
 \indexentry{単位元|hyperpage}{65}
 \indexentry{逆元|hyperpage}{65}
