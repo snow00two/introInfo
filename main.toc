@@ -1,86 +1,86 @@
-\contentsline {chapter}{イントロダクション}{iii}{Doc-Start}%
-\contentsline {chapter}{\numberline {第1章}CLI入門}{1}{chapter.1}%
-\contentsline {section}{\numberline {1.1}コンピュータの歴史}{1}{section.1.1}%
-\contentsline {section}{\numberline {1.2}GUIの歴史}{3}{section.1.2}%
-\contentsline {section}{\numberline {1.3}CLI}{4}{section.1.3}%
-\contentsline {section}{\numberline {1.4}CLI 実践演習}{6}{section.1.4}%
-\contentsline {chapter}{\numberline {第2章}デジタルデータ}{11}{chapter.2}%
-\contentsline {section}{\numberline {2.1}二進法}{11}{section.2.1}%
-\contentsline {section}{\numberline {2.2}テキストデータ}{12}{section.2.2}%
-\contentsline {section}{\numberline {2.3}画像データ}{17}{section.2.3}%
-\contentsline {section}{\numberline {2.4}音声データ}{20}{section.2.4}%
-\contentsline {section}{\numberline {2.5}実行ファイル}{21}{section.2.5}%
-\contentsline {section}{\numberline {2.6}データの取扱い}{23}{section.2.6}%
-\contentsline {chapter}{\numberline {第3章}コンピュータの原理}{29}{chapter.3}%
-\contentsline {section}{\numberline {3.1}論理回路}{29}{section.3.1}%
-\contentsline {section}{\numberline {3.2}フリップフロップ回路とメモリ}{34}{section.3.2}%
-\contentsline {section}{\numberline {3.3}有限オートマトン}{38}{section.3.3}%
-\contentsline {section}{\numberline {3.4}チューリングマシン}{40}{section.3.4}%
-\contentsline {section}{\numberline {3.5}ユニバーサルチューリングマシン}{43}{section.3.5}%
-\contentsline {chapter}{\numberline {第4章}インターネット}{47}{chapter.4}%
-\contentsline {section}{\numberline {4.1}インターネットの仕組み}{47}{section.4.1}%
-\contentsline {subsection}{\numberline {4.1.1}コミュニケーションとメディアの歴史}{47}{subsection.4.1.1}%
-\contentsline {subsection}{\numberline {4.1.2}インターネットの歴史}{48}{subsection.4.1.2}%
-\contentsline {subsection}{\numberline {4.1.3}LANや携帯電話}{49}{subsection.4.1.3}%
-\contentsline {subsection}{\numberline {4.1.4}TCP/IP}{51}{subsection.4.1.4}%
-\contentsline {subsection}{\numberline {4.1.5}Utilities}{55}{subsection.4.1.5}%
-\contentsline {section}{\numberline {4.2}Webの仕組み}{55}{section.4.2}%
-\contentsline {subsection}{\numberline {4.2.1}Webの始まり}{55}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {4.2.2}Webの発展}{56}{subsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.2.3}Webのサーバー・クライアントの演習}{61}{subsection.4.2.3}%
-\contentsline {chapter}{\numberline {第5章}セキュリティ}{65}{chapter.5}%
-\contentsline {section}{\numberline {5.1}暗号の数理}{65}{section.5.1}%
-\contentsline {subsection}{\numberline {5.1.1}$\mathbf Z$の剰余類}{65}{subsection.5.1.1}%
-\contentsline {subsection}{\numberline {5.1.2}公開鍵暗号---RSA}{70}{subsection.5.1.2}%
-\contentsline {subsection}{\numberline {5.1.3}デジタル署名}{72}{subsection.5.1.3}%
-\contentsline {subsection}{\numberline {5.1.4}認証局}{73}{subsection.5.1.4}%
-\contentsline {subsection}{\numberline {5.1.5}暗号を実装するプロトコル}{74}{subsection.5.1.5}%
-\contentsline {section}{\numberline {5.2}セキュリティマネージメント}{74}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}セキュリティの基本概念}{74}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}技術的脅威 }{77}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}技術的脅威への対応}{79}{subsection.5.2.3}%
-\contentsline {subsection}{\numberline {5.2.4}人間的・物理的脅威と対応}{82}{subsection.5.2.4}%
-\contentsline {chapter}{\numberline {第6章}情報・社会・AI・健康}{87}{chapter.6}%
-\contentsline {section}{\numberline {6.1}情報とは}{87}{section.6.1}%
-\contentsline {section}{\numberline {6.2}情報社会と法律}{87}{section.6.2}%
-\contentsline {section}{\numberline {6.3}AIの発達の歴史}{88}{section.6.3}%
-\contentsline {section}{\numberline {6.4}情報社会と心と体の健康}{88}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}データ}{89}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}対策の前提となる考え方}{89}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}デジタルデトックス}{91}{subsection.6.4.3}%
-\contentsline {chapter}{\numberline {付録A}Excelの関数とVBA}{93}{appendix.A}%
-\contentsline {section}{\numberline {A.1}Excelの関数とVBA}{93}{section.A.1}%
-\contentsline {subsection}{\numberline {A.1.1}Excel の関数でのプログラミング}{93}{subsection.A.1.1}%
-\contentsline {subsection}{\numberline {A.1.2}VBAでのプログラミング}{94}{subsection.A.1.2}%
-\contentsline {subsection}{\numberline {A.1.3}関数によるデータ分析}{99}{subsection.A.1.3}%
-\contentsline {subsection}{\numberline {A.1.4}歴史と参考文献}{100}{subsection.A.1.4}%
-\contentsline {chapter}{\numberline {付録B}TeXとMarkdown}{103}{appendix.B}%
-\contentsline {section}{\numberline {B.1}\TeX }{103}{section.B.1}%
-\contentsline {subsection}{\numberline {B.1.1}\TeX のインストール}{103}{subsection.B.1.1}%
-\contentsline {subsection}{\numberline {B.1.2}\TeX のタイプセット}{104}{subsection.B.1.2}%
-\contentsline {subsection}{\numberline {B.1.3}\TeX の図式作成ソフト}{108}{subsection.B.1.3}%
-\contentsline {subsection}{\numberline {B.1.4}\TeX の描画ソフト}{108}{subsection.B.1.4}%
-\contentsline {section}{\numberline {B.2}Markdown}{115}{section.B.2}%
-\contentsline {chapter}{\numberline {付録C}JavaScript と p5.js}{119}{appendix.C}%
-\contentsline {section}{\numberline {C.1} p5.js の2Dアプリ}{119}{section.C.1}%
-\contentsline {subsection}{\numberline {C.1.1}p5.js}{119}{subsection.C.1.1}%
-\contentsline {subsection}{\numberline {C.1.2}一般のJavaScriptの動かし方}{120}{subsection.C.1.2}%
-\contentsline {subsection}{\numberline {C.1.3}JavaScriptの言語仕様}{121}{subsection.C.1.3}%
-\contentsline {subsection}{\numberline {C.1.4}2Dアプリのソース}{122}{subsection.C.1.4}%
-\contentsline {subsection}{\numberline {C.1.5}p5.js の2Dモードの説明とソースファイルの解説}{126}{subsection.C.1.5}%
-\contentsline {section}{\numberline {C.2} p5.js の 3D-アプリ}{127}{section.C.2}%
-\contentsline {subsection}{\numberline {C.2.1}3Dアプリのソース}{127}{subsection.C.2.1}%
-\contentsline {subsection}{\numberline {C.2.2}p5.js の3Dモードの説明とソースファイルの解説}{130}{subsection.C.2.2}%
-\contentsline {chapter}{\numberline {付録D}ShellとShell Script 入門}{133}{appendix.D}%
-\contentsline {section}{\numberline {D.1}標準入出力とパイプ}{133}{section.D.1}%
-\contentsline {section}{\numberline {D.2}Shell Script}{134}{section.D.2}%
-\contentsline {chapter}{\numberline {付録E}Git と GitHub}{139}{appendix.E}%
-\contentsline {section}{\numberline {E.1}バージョン管理の必要性}{139}{section.E.1}%
-\contentsline {section}{\numberline {E.2}バージョン管理ツールの歴史}{140}{section.E.2}%
-\contentsline {section}{\numberline {E.3}Gitのインストール}{140}{section.E.3}%
-\contentsline {section}{\numberline {E.4}Git の最低限の基本操作}{141}{section.E.4}%
-\contentsline {section}{\numberline {E.5}Git のやや詳しい操作}{143}{section.E.5}%
-\contentsline {section}{\numberline {E.6}GitHub}{145}{section.E.6}%
-\contentsline {section}{\numberline {E.7}VSCode と Git/GitHub}{148}{section.E.7}%
-\contentsline {section}{\numberline {E.8}GitHub Pages}{148}{section.E.8}%
-\contentsline {section}{\numberline {E.9}この先に}{150}{section.E.9}%
+\contentsline {chapter}{イントロダクション}{iii}{section*.2}%
+\contentsline {chapter}{\numberline {第1章}CLI入門}{1}{section*.4}%
+\contentsline {section}{\numberline {1.1}コンピュータの歴史}{1}{section*.5}%
+\contentsline {section}{\numberline {1.2}GUIの歴史}{3}{section*.6}%
+\contentsline {section}{\numberline {1.3}CLI}{3}{section*.7}%
+\contentsline {section}{\numberline {1.4}CLI 実践演習}{6}{section*.8}%
+\contentsline {chapter}{\numberline {第2章}デジタルデータ}{11}{section*.9}%
+\contentsline {section}{\numberline {2.1}二進法}{11}{section*.10}%
+\contentsline {section}{\numberline {2.2}テキストデータ}{12}{section*.11}%
+\contentsline {section}{\numberline {2.3}画像データ}{17}{section*.12}%
+\contentsline {section}{\numberline {2.4}音声データ}{20}{section*.13}%
+\contentsline {section}{\numberline {2.5}実行ファイル}{21}{section*.14}%
+\contentsline {section}{\numberline {2.6}データの取扱い}{22}{section*.15}%
+\contentsline {chapter}{\numberline {第3章}コンピュータの原理}{29}{section*.16}%
+\contentsline {section}{\numberline {3.1}論理回路}{29}{section*.17}%
+\contentsline {section}{\numberline {3.2}フリップフロップ回路とメモリ}{34}{section*.18}%
+\contentsline {section}{\numberline {3.3}有限オートマトン}{38}{section*.19}%
+\contentsline {section}{\numberline {3.4}チューリングマシン}{40}{section*.20}%
+\contentsline {section}{\numberline {3.5}ユニバーサルチューリングマシン}{43}{section*.21}%
+\contentsline {chapter}{\numberline {第4章}インターネット}{47}{section*.22}%
+\contentsline {section}{\numberline {4.1}インターネットの仕組み}{47}{section*.23}%
+\contentsline {subsection}{\numberline {4.1.1}コミュニケーションとメディアの歴史}{47}{section*.24}%
+\contentsline {subsection}{\numberline {4.1.2}インターネットの歴史}{48}{section*.25}%
+\contentsline {subsection}{\numberline {4.1.3}LANや携帯電話}{49}{section*.26}%
+\contentsline {subsection}{\numberline {4.1.4}TCP/IP}{51}{section*.27}%
+\contentsline {subsection}{\numberline {4.1.5}Utilities}{55}{section*.28}%
+\contentsline {section}{\numberline {4.2}Webの仕組み}{55}{section*.29}%
+\contentsline {subsection}{\numberline {4.2.1}Webの始まり}{55}{section*.30}%
+\contentsline {subsection}{\numberline {4.2.2}Webの発展}{56}{section*.31}%
+\contentsline {subsection}{\numberline {4.2.3}Webのサーバー・クライアントの演習}{61}{section*.32}%
+\contentsline {chapter}{\numberline {第5章}セキュリティ}{65}{section*.33}%
+\contentsline {section}{\numberline {5.1}暗号の数理}{65}{section*.34}%
+\contentsline {subsection}{\numberline {5.1.1}$\mathbf Z$の剰余類}{65}{section*.35}%
+\contentsline {subsection}{\numberline {5.1.2}公開鍵暗号---RSA}{70}{section*.36}%
+\contentsline {subsection}{\numberline {5.1.3}デジタル署名}{72}{section*.37}%
+\contentsline {subsection}{\numberline {5.1.4}認証局}{73}{section*.38}%
+\contentsline {subsection}{\numberline {5.1.5}暗号を実装するプロトコル}{74}{section*.39}%
+\contentsline {section}{\numberline {5.2}セキュリティマネージメント}{74}{section*.40}%
+\contentsline {subsection}{\numberline {5.2.1}セキュリティの基本概念}{74}{section*.41}%
+\contentsline {subsection}{\numberline {5.2.2}技術的脅威 }{76}{section*.42}%
+\contentsline {subsection}{\numberline {5.2.3}技術的脅威への対応}{79}{section*.43}%
+\contentsline {subsection}{\numberline {5.2.4}人間的・物理的脅威と対応}{82}{section*.44}%
+\contentsline {chapter}{\numberline {第6章}情報・社会・AI・健康}{87}{section*.45}%
+\contentsline {section}{\numberline {6.1}情報とは}{87}{section*.46}%
+\contentsline {section}{\numberline {6.2}情報社会と法律}{87}{section*.47}%
+\contentsline {section}{\numberline {6.3}AIの発達の歴史}{88}{section*.48}%
+\contentsline {section}{\numberline {6.4}情報社会と心と体の健康}{88}{section*.49}%
+\contentsline {subsection}{\numberline {6.4.1}データ}{88}{section*.50}%
+\contentsline {subsection}{\numberline {6.4.2}対策の前提となる考え方}{89}{section*.51}%
+\contentsline {subsection}{\numberline {6.4.3}デジタルデトックス}{90}{section*.52}%
+\contentsline {chapter}{\numberline {付録A}Excelの関数とVBA}{93}{section*.53}%
+\contentsline {section}{\numberline {A.1}Excelの関数とVBA}{93}{section*.54}%
+\contentsline {subsection}{\numberline {A.1.1}Excel の関数でのプログラミング}{93}{section*.55}%
+\contentsline {subsection}{\numberline {A.1.2}VBAでのプログラミング}{94}{section*.56}%
+\contentsline {subsection}{\numberline {A.1.3}関数によるデータ分析}{98}{section*.57}%
+\contentsline {subsection}{\numberline {A.1.4}歴史と参考文献}{100}{section*.58}%
+\contentsline {chapter}{\numberline {付録B}TeXとMarkdown}{103}{section*.59}%
+\contentsline {section}{\numberline {B.1}\TeX }{103}{section*.60}%
+\contentsline {subsection}{\numberline {B.1.1}\TeX のインストール}{103}{section*.61}%
+\contentsline {subsection}{\numberline {B.1.2}\TeX のタイプセット}{104}{section*.62}%
+\contentsline {subsection}{\numberline {B.1.3}\TeX の図式作成ソフト}{107}{section*.63}%
+\contentsline {subsection}{\numberline {B.1.4}\TeX の描画ソフト}{108}{section*.64}%
+\contentsline {section}{\numberline {B.2}Markdown}{114}{section*.65}%
+\contentsline {chapter}{\numberline {付録C}JavaScript と p5.js}{119}{section*.66}%
+\contentsline {section}{\numberline {C.1} p5.js の2Dアプリ}{119}{section*.67}%
+\contentsline {subsection}{\numberline {C.1.1}p5.js}{119}{section*.68}%
+\contentsline {subsection}{\numberline {C.1.2}一般のJavaScriptの動かし方}{120}{section*.69}%
+\contentsline {subsection}{\numberline {C.1.3}JavaScriptの言語仕様}{121}{section*.70}%
+\contentsline {subsection}{\numberline {C.1.4}2Dアプリのソース}{122}{section*.71}%
+\contentsline {subsection}{\numberline {C.1.5}p5.js の2Dモードの説明とソースファイルの解説}{125}{section*.72}%
+\contentsline {section}{\numberline {C.2} p5.js の 3D-アプリ}{128}{section*.73}%
+\contentsline {subsection}{\numberline {C.2.1}3Dアプリのソース}{128}{section*.74}%
+\contentsline {subsection}{\numberline {C.2.2}p5.js の3Dモードの説明とソースファイルの解説}{130}{section*.75}%
+\contentsline {chapter}{\numberline {付録D}ShellとShell Script 入門}{133}{section*.76}%
+\contentsline {section}{\numberline {D.1}標準入出力とパイプ}{133}{section*.77}%
+\contentsline {section}{\numberline {D.2}Shell Script}{134}{section*.78}%
+\contentsline {chapter}{\numberline {付録E}Git と GitHub}{139}{section*.79}%
+\contentsline {section}{\numberline {E.1}バージョン管理の必要性}{139}{section*.80}%
+\contentsline {section}{\numberline {E.2}バージョン管理ツールの歴史}{140}{section*.81}%
+\contentsline {section}{\numberline {E.3}Gitのインストール}{140}{section*.82}%
+\contentsline {section}{\numberline {E.4}Git の最低限の基本操作}{140}{section*.83}%
+\contentsline {section}{\numberline {E.5}Git のやや詳しい操作}{143}{section*.84}%
+\contentsline {section}{\numberline {E.6}GitHub}{145}{section*.85}%
+\contentsline {section}{\numberline {E.7}VSCode と Git/GitHub}{148}{section*.86}%
+\contentsline {section}{\numberline {E.8}GitHub Pages}{148}{section*.87}%
+\contentsline {section}{\numberline {E.9}この先に}{150}{section*.88}%

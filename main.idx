@@ -13,9 +13,9 @@
 \indexentry{カラーコード|hyperpage}{18}
 \indexentry{サンプリング周波数|hyperpage}{20}
 \indexentry{サンプリング|hyperpage}{20}
-\indexentry{サンプリング定理|hyperpage}{21}
-\indexentry{量子化ビット数|hyperpage}{21}
-\indexentry{構造化データ|hyperpage}{23}
+\indexentry{サンプリング定理|hyperpage}{20}
+\indexentry{量子化ビット数|hyperpage}{20}
+\indexentry{構造化データ|hyperpage}{22}
 \indexentry{一方向ハッシュ関数|hyperpage}{25}
 \indexentry{レインボーテーブル|hyperpage}{26}
 \indexentry{辞書攻撃|hyperpage}{26}
@@ -34,7 +34,7 @@
 \indexentry{インターネット|hyperpage}{49}
 \indexentry{プロトコル|hyperpage}{51}
 \indexentry{IP address|hyperpage}{52}
-\indexentry{DHCP|hyperpage}{53}
+\indexentry{DHCP|hyperpage}{52}
 \indexentry{ドメインネーム|hyperpage}{53}
 \indexentry{トップドメイン|hyperpage}{53}
 \indexentry{DNS|hyperpage}{53}
@@ -73,17 +73,17 @@
 \indexentry{素体|hyperpage}{69}
 \indexentry{秘密鍵暗号|hyperpage}{70}
 \indexentry{公開鍵暗号|hyperpage}{70}
-\indexentry{RSA|hyperpage}{71}
+\indexentry{RSA|hyperpage}{70}
 \indexentry{デジタル署名|hyperpage}{72}
 \indexentry{中間者攻撃|hyperpage}{73}
 \indexentry{認証局|hyperpage}{73}
 \indexentry{情報セキュリティ|hyperpage}{74}
 \indexentry{情報セキュリティマネージメント|hyperpage}{74}
 \indexentry{機密性|hyperpage}{74}
-\indexentry{統一性|hyperpage}{75}
-\indexentry{有用性|hyperpage}{75}
-\indexentry{情報資産|hyperpage}{76}
-\indexentry{脅威|hyperpage}{76}
+\indexentry{統一性|hyperpage}{74}
+\indexentry{有用性|hyperpage}{74}
+\indexentry{情報資産|hyperpage}{75}
+\indexentry{脅威|hyperpage}{75}
 \indexentry{脆弱性|hyperpage}{76}
 \indexentry{リスク|hyperpage}{76}
 \indexentry{サイバーキルチェーン|hyperpage}{77}
