@@ -70,16 +70,16 @@
 \indexentry{オイラー関数|hyperpage}{67}
 \indexentry{フェルマーの小定理|hyperpage}{68}
 \indexentry{標数|hyperpage}{69}
-\indexentry{素体|hyperpage}{70}
+\indexentry{素体|hyperpage}{69}
 \indexentry{秘密鍵暗号|hyperpage}{70}
-\indexentry{公開鍵暗号|hyperpage}{71}
+\indexentry{公開鍵暗号|hyperpage}{70}
 \indexentry{RSA|hyperpage}{71}
 \indexentry{デジタル署名|hyperpage}{72}
 \indexentry{中間者攻撃|hyperpage}{73}
 \indexentry{認証局|hyperpage}{73}
 \indexentry{情報セキュリティ|hyperpage}{74}
 \indexentry{情報セキュリティマネージメント|hyperpage}{74}
-\indexentry{機密性|hyperpage}{75}
+\indexentry{機密性|hyperpage}{74}
 \indexentry{統一性|hyperpage}{75}
 \indexentry{有用性|hyperpage}{75}
 \indexentry{情報資産|hyperpage}{76}
@@ -96,5 +96,5 @@
 \indexentry{チャレンジ|hyperpage}{80}
 \indexentry{ファイヤーウォール|hyperpage}{80}
 \indexentry{VPN|hyperpage}{81}
-\indexentry{ゼロトラスト|hyperpage}{82}
+\indexentry{ゼロトラスト|hyperpage}{81}
 \indexentry{ソーシャルエンジニアリング|hyperpage}{84}
